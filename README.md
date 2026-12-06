@@ -199,11 +199,3 @@ curl -X POST http://127.0.0.1:5001/presences \
 ## Technologies
 
 Python, Flask, Requests, Streamlit, Pandas, hashlib (SHA-256)
-
-## Auteur
-
-*Ton nom, ta formation et l'année.*
-
-## Licence
-
-*À préciser (par exemple MIT).*
